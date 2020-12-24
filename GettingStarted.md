@@ -34,14 +34,14 @@ pip3 -r install requirements.txt
 
 ## Add receivers through the WebUI
 1. Open the hamburger menu in the upper right of the map.
-  - ![hamburger icon](https://github.com/ckoval7/df-aggregator/blob/master/screenshots/hamburger_icon.png?raw=true)
+  - [[/images/hamburger_icon.png]]
 1. Under 'Receivers', click the plus '+'
-    - ![add button](https://github.com/ckoval7/df-aggregator/blob/master/screenshots/new_receiver.png?raw=true)
+    - [[/images/new_receiver.png]]
 1. Enter the URL for the XML data of your receiver.
   - For example, `http://192.168.1.4:8081/DOA_value.html`
-  - ![enter url](https://github.com/ckoval7/df-aggregator/blob/master/screenshots/receiver_url.png?raw=true)
+  - [[/images/receiver_url.png]]
 1. Click the save icon.
-  - ![receiver ready](https://github.com/ckoval7/df-aggregator/blob/master/screenshots/receiver_ready.png?raw=true)
+  - [[/images/receiver_ready.png]]
 
 ## Optional Items
 
