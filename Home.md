@@ -3,7 +3,7 @@
 Welcome to the DFA Wiki. Here you'll soon find tutorials and guides to help you
 understand how to use this software.
 
-- Check out the [GettingStarted](Quickstart Guide)
+- Check out the [Quickstart Guide](GettingStarted)
 
 ## Under Construction
 
