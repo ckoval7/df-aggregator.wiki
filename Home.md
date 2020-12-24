@@ -1,10 +1,16 @@
+# DF-Aggregator
+
+Welcome to the DFA Wiki. Here you'll soon find tutorials and guides to help you
+understand how to use this software.
+
+- Check out the [GettingStarted](Quickstart Guide)
+
 ## Under Construction
 
-This wiki is currently under construction. Check back for updates as new content as added. 
+This wiki is currently under construction. Check back for updates as new content
+is added.
 
 ## Currently planned pages:
 
-* Quick Start Guide
 * In Depth Tutorial
 * How to integrate your own DOA platform
-
