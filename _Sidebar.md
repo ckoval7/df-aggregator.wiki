@@ -1,3 +1,3 @@
 ### [Home](Home)
-## [Getting Started](GettingStarted)
+#### [Getting Started](GettingStarted)
 ### [Contributing](Contributing)
