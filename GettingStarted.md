@@ -34,14 +34,14 @@ pip3 -r install requirements.txt
 
 ## Add receivers through the WebUI
 1. Open the hamburger menu in the upper right of the map.
-  - [[/images/hamburger_icon.png]]
+    - [[/images/hamburger_icon.png]]
 1. Under 'Receivers', click the plus '+'
     - [[/images/new_receiver.png]]
 1. Enter the URL for the XML data of your receiver.
-  - For example, `http://192.168.1.4:8081/DOA_value.html`
-  - [[/images/receiver_url.png]]
+    - For example, `http://192.168.1.4:8081/DOA_value.html`
+    - [[/images/receiver_url.png]]
 1. Click the save icon.
-  - [[/images/receiver_ready.png]]
+    - [[/images/receiver_ready.png]]
 
 ## Optional Items
 
