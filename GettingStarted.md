@@ -25,7 +25,7 @@ If you're using DFA with simulated data, you will not need the Kerberos SDR soft
 ## Install
 ```
 cd df-aggregator
-pip3 -r install requirements.txt
+pip3 install -r requirements.txt
 ```
 
 ## Starting the Application
