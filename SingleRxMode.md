@@ -134,5 +134,5 @@ is run against each AOI individually.
 [[/images/singlerxmode/double_aoi.png]]
 
 ### Deleting an AOI
-Deleting an AOI is safe to do. All intersections that previously categorized under
+Deleting an AOI is safe to do. All intersections that were previously categorized under
 that AOI are simply set to uncategorized (AOI -1).
