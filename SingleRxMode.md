@@ -86,8 +86,53 @@ isn't located (Exclusion Areas). DFA provides an intuitive point and click inter
 for defining those regions. You can either define them ahead of time, at any point in
 the DFing process, or even not at all if you feel you have a clean data set.
 
+These features are also available in normal networked DFing mode, however they
+provide a minimal advantage and it would be best just to let the clustering
+algorithm do it's thing.
+
 ### Exclusion Areas
-Under Construction
+Exclusion areas let you define areas on the map where you know you won't find a
+transmitter. Once you define an Exclusion Area on the map, any intersections that
+get computed inside of it will not be saved to the database.
+
+You can also define an exclusion area after you've collected intersections. It makes
+a great tool for cleaning up the database of erroneous intersections. After you
+define the exclusion area, click the rules button to remove those intersections
+from the database. After applying the rules, click the "Refresh" button under the
+sliders on the left side of the map. Use this carefully since deleting intersections
+is a permanent operation.
+
+[[/images/singlerxmode/exclusion_before.png]]
+
+[[/images/singlerxmode/exclusion_after.png]]
+
+Exclusion Areas supersede Areas of Interest. If you define an AOI inside the
+exclusion area, it will be ignored.
 
 ### Areas of Interest
-Under Construction
+Areas of Interest (AOIs) are the opposite of Exclusion Areas. When you define them
+on the map, and intersections outside the AOIs will not be saved to the database.
+These are very helpful if you have a general idea where the transmitter might be,
+and is even more helpful in a scenario where you're tracking multiple transmitters.
+
+You'll notice you get one rules button for the whole group rather than for each
+individual AOI. This is to hopefully prevent you from running the AOI rule set
+before you define every AOI you intended to. Running the AOI rule set does the
+following:
+
+1. Asks you if you're sure you want to continue.
+1. Checks if an intersection is in an exclusion area, if it is, deletes it.
+1. Checks if an intersection is in an AOI, if it is, assigns it to that AOI.
+1. All leftover intersections are deleted.
+
+As you can see, running the AOI rules too soon can cause you to lose a lot of data.
+This data is lost forever.
+
+Once AOIs are defined and intersections are categorized, the clustering algorithm
+is run against each AOI individually.
+
+[[/images/singlerxmode/double_aoi.png]]
+
+### Deleting an AOI
+Deleting an AOI is safe to do. All intersections that previously categorized under
+that AOI are simply set to uncategorized (AOI -1).
