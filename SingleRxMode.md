@@ -133,6 +133,13 @@ is run against each AOI individually.
 
 [[/images/singlerxmode/double_aoi.png]]
 
+### Creating an AOI or Exclusion Area
+Creating an AOI is easy. Click the plus (+) button for the type of AOI you'd like
+to create. On the map, click the center point, then click another location on the
+map to set your desired radius. Click save when you're done.
+
+[[/images/singlerxmode/create-aoi.gif]]
+
 ### Deleting an AOI
 Deleting an AOI is safe to do. All intersections that were previously categorized under
 that AOI are simply set to uncategorized (AOI -1).
