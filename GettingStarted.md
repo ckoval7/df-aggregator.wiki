@@ -12,7 +12,7 @@ Python 3.6.9
 #### Extended XML KSDR Software
 Chances are, if you're using this software, you'll using it with a Kerberos SDR.
 If that's the case you'll need a modified version of the software which produces
-a complete XML output which produces all the data DFA requires. Go to the link
+a complete XML output which provides all the data DFA requires. Go to the link
 below and follow the installation instructions.
 
 https://github.com/ckoval7/kerberossdr
