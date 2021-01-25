@@ -64,7 +64,7 @@ instructions for installing npm.
       timeline: false,
     });
     ```
-    1. Remove the comments from the imageryProvider section:
+    2. Remove the comments from the imageryProvider section:
     ```
     var viewer = new Cesium.Viewer('cesiumContainer', {
       imageryProvider : new Cesium.TileMapServiceImageryProvider({
