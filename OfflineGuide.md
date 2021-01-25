@@ -8,7 +8,7 @@ your tile server.
 
 ## Download CesiumJS
 
-There are three methods available for downloading the CesiumJS library. Please
+There are two methods available for downloading the CesiumJS library. Please
 select the method best suited to your situation.
 
 ### Method 1: Using npm
