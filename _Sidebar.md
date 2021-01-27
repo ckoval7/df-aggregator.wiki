@@ -1,5 +1,5 @@
 ### [Home](Home)
-#### [Getting Started](GettingStarted)
-#### [Single Receiver Mode](SingleRxMode)
-#### [Using DFA Offline](OfflineGuide)
+### [Getting Started](GettingStarted)
+### [Single Receiver Mode](SingleRxMode)
+### [Using DFA Offline](OfflineGuide)
 ### [Contributing](Contributing)
