@@ -56,6 +56,7 @@ instructions for installing npm.
     1. Look for the following lines in `cesium.tpl`:
     ```
     var viewer = new Cesium.Viewer('cesiumContainer', {
+      imageryProvider: esri,
       // imageryProvider : new Cesium.TileMapServiceImageryProvider({
       //   url : Cesium.buildModuleUrl('Assets/Textures/NaturalEarthII')
       // }),
@@ -64,9 +65,10 @@ instructions for installing npm.
       timeline: false,
     });
     ```
-    2. Remove the comments from the imageryProvider section:
+    2. Comment out the esri imagery provider, then remove the comments from the imageryProvider section:
     ```
     var viewer = new Cesium.Viewer('cesiumContainer', {
+      // imageryProvider: esri,
       imageryProvider : new Cesium.TileMapServiceImageryProvider({
         url : Cesium.buildModuleUrl('Assets/Textures/NaturalEarthII')
       }),
