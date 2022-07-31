@@ -65,9 +65,10 @@ instructions for installing npm.
       // imageryProvider : new Cesium.TileMapServiceImageryProvider({
       //   url : Cesium.buildModuleUrl('Assets/Textures/NaturalEarthII')
       // }),
-      sceneModePicker: false,
+      sceneModePicker: true,
       homeButton: false,
       timeline: false,
+      mapProjection : new Cesium.WebMercatorProjection(),
     });
     ```
     2. Comment out the esri imagery provider, then remove the comments from the imageryProvider section:
@@ -80,5 +81,6 @@ instructions for installing npm.
       sceneModePicker: false,
       homeButton: false,
       timeline: false,
+      mapProjection : new Cesium.WebMercatorProjection(),
     });
     ```
